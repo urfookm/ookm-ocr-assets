@@ -1,0 +1,1 @@
+# ookm-ocr-assets
