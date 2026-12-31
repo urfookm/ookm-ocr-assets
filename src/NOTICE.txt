@@ -1,0 +1,9 @@
+PaddleOCR.js 0.4.2 (Apache-2.0), PaddlePaddle Authors.
+https://github.com/PaddlePaddle/PaddleOCR/tree/main/paddleocr-js
+The matching official worker entry and unmodified PaddleOCR ONNX model tar assets are served on the application's own origin. Model asset locations are those published by the PaddleOCR.js 0.4.2 package (see SHA256SUMS.txt).
+ONNX Runtime Web 1.24.3 (MIT), Microsoft Corporation.
+https://github.com/microsoft/onnxruntime
+OpenCV.js (Apache-2.0), OpenCV community; bundled in official worker.
+https://github.com/opencv/opencv
+The upstream worker also bundles Clipper and js-yaml. For upstream dependency attribution see PaddleOCR.js package source and license.
+The application uses its own lightweight isolated worker client for the versioned SDK message protocol. No photo is sent to the model asset host.
