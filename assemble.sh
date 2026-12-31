@@ -46,6 +46,7 @@ cp src/client.mjs "$V/paddle/client.mjs"
 cp src/NOTICE.txt src/SHA256SUMS.txt src/LICENSE-OpenCV.txt src/LICENSE-PaddleOCR.txt src/LICENSE-js-yaml.txt "$V/paddle/"
 cp src/TESSERACT-JS-LICENSE.md src/tesseract.min.js.LICENSE.txt src/worker.min.js.LICENSE.txt "$V/"
 cp src/lang-LICENSE.txt "$V/lang/LICENSE.txt"
+cp src/LICENSE-ONNXRuntime.txt src/ThirdPartyNotices-ONNXRuntime.txt "$V/paddle/wasm/"
 cp .nojekyll site/.nojekyll
 cp index.html site/index.html
 
@@ -84,6 +85,8 @@ be0e129949062ad50290ef94683fac8be5bb6156f709e030b7a5f1661a2f6c17  vendor/paddle/
 cdf963ced7d25a0f98901a547647b4d6e2dbe0197fd78c87a059a87b0e542fe2  vendor/tesseract.min.js.LICENSE.txt
 576b7df7e3393e137e51849357c9adb53fe7ac1bb69bfa06cf3d61520f182c6d  vendor/worker.min.js
 45f54171aeaa1d10c0c1a66f374b7bba1f02472b1487fbe892eec04f840002ac  vendor/worker.min.js.LICENSE.txt
+2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c  vendor/paddle/wasm/LICENSE-ONNXRuntime.txt
+0e07b95f3a8d6230037707c5c4a2b554d12c4cb67369669ac255635528ffcee2  vendor/paddle/wasm/ThirdPartyNotices-ONNXRuntime.txt
 EOF
 ( cd site/v1 && sha256sum -c ../../.dl/EXPECTED )
 test "$(gzip -dc "$V/lang/eng.traineddata.gz" | sha256sum | cut -d' ' -f1)" = "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
