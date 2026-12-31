@@ -1,0 +1,20 @@
+name: Build and hash-check OCR assets (no deploy)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Assemble vendor assets from pinned upstreams (hash-verified)
+        run: bash assemble.sh
+      - name: Show assembled file count and hashes
+        run: |
+          find site -type f | sort
+          find site -type f | wc -l
+          du -sh site
